@@ -1,5 +1,5 @@
 summary: A small build system with a focus on speed
 webpage: https://ninja-build.org/
 version: 1.13.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.3-amd64/releases/download/2026.11.27/ninja-1.13.2-freebsd-14.3-amd64.release.tar.xz
-bin-sha: 4636fe3a9ee8e223e3c93932629d5a5808fdac903a9a514775f0eea75283ca75
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.3-amd64/releases/download/2026.11.30/ninja-1.13.2-freebsd-14.3-amd64.release.tar.xz
+bin-sha: 695693751efd6f0607da3c9f3ca1b1f8dc1a7530f4fa60c8a505afdc48154bce
