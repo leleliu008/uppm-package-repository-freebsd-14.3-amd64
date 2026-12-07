@@ -1,5 +1,5 @@
 summary: Fast Lexical Analyzer, generates Scanners (tokenizers)
 webpage: https://github.com/westes/flex
-version: 2.6.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.3-amd64/releases/download/2026.11.30/flex-2.6.4-freebsd-14.3-amd64.release.tar.xz
-bin-sha: 00c9b5e32ea3ce215f8bab05ad5b5796f8b5d19a47677dcc304e32a7576b197d
+version: 2.7.16
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.3-amd64/releases/download/2026.12.07/flex-2.7.16-freebsd-14.3-amd64.release.tar.xz
+bin-sha: 51eac9582752adaff91739facebbc304c5f0e92d1ea33b3d8a6a5e4cf7159393

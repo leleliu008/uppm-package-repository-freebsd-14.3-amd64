@@ -1,5 +1,5 @@
 summary: A command-line tool for extracting zip-compressed archives(.zip files)
 webpage: https://infozip.sourceforge.io/UnZip.html
 version: 6.0.32
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.3-amd64/releases/download/2026.11.30/unzip-6.0.32-freebsd-14.3-amd64.release.tar.xz
-bin-sha: d16ffc43546a6f65f722f9c581e0218b3d5290bb7c4397bbb5ce29c814e5fc40
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.3-amd64/releases/download/2026.12.07/unzip-6.0.32-freebsd-14.3-amd64.release.tar.xz
+bin-sha: d92939dd9c7cf0282a42d2593eb6a1181432f482d8fcda8869613f37abc15e52

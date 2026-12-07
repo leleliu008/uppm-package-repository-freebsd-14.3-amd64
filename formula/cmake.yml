@@ -1,5 +1,5 @@
 summary: Cross-platform make
 webpage: https://www.cmake.org/
 version: 3.31.12
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.3-amd64/releases/download/2026.11.30/cmake-3.31.12-freebsd-14.3-amd64.release.tar.xz
-bin-sha: c3df8b3de6ef8981d6e7e289f3deb1f86e110c35c53969595f1b2bfef4528510
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.3-amd64/releases/download/2026.12.07/cmake-3.31.12-freebsd-14.3-amd64.release.tar.xz
+bin-sha: fcd56b1ed1a7ce28224d45a5ac1a19549ca095b9788a0927b4b2b1651ab60f07
