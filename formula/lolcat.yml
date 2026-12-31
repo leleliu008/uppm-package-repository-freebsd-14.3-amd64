@@ -1,5 +1,5 @@
 summary: Rainbows and unicorns in your console
 webpage: https://github.com/jaseg/lolcat
 version: 1.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.3-amd64/releases/download/2026.12.07/lolcat-1.4-freebsd-14.3-amd64.release.tar.xz
-bin-sha: df83e4f059ace59596776fa556e3fd42f390319499f3718741a13788d503a7b8
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.3-amd64/releases/download/2026.12.31/lolcat-1.4-freebsd-14.3-amd64.release.tar.xz
+bin-sha: 25ae2bc73c4553fcf80e03eb24ab09748ec6d9e595b3a0f9df0489f41f57119e

@@ -1,5 +1,5 @@
 summary: A collections of command-line utilities provided by libxml2
 webpage: https://gitlab.gnome.org/GNOME/libxml2
-version: 2.15.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.3-amd64/releases/download/2026.12.07/xmlutils-2.15.3-freebsd-14.3-amd64.release.tar.xz
-bin-sha: c780fa4737b8dba84473283b59bb7e23966805b1227993397c5726b215074005
+version: 2.15.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.3-amd64/releases/download/2026.12.31/xmlutils-2.15.4-freebsd-14.3-amd64.release.tar.xz
+bin-sha: b42019d2597e26508ed8cb8a0d3ac715f46ff6327aa38fad6ccf611ee48ef2fa

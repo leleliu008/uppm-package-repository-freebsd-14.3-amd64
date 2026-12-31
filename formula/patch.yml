@@ -1,5 +1,5 @@
 summary: Apply a diff file to an original
-webpage: https://savannah.gnu.org/projects/patch
-version: 2.8
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.3-amd64/releases/download/2026.12.07/patch-2.8-freebsd-14.3-amd64.release.tar.xz
-bin-sha: ca37761ba9a86bf41e68a9f7a4161b96bfb84fd5237b112befe55333cf873bec
+webpage: https://www.gnu.org/software/patch
+version: 2.8.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.3-amd64/releases/download/2026.12.31/patch-2.8.1-freebsd-14.3-amd64.release.tar.xz
+bin-sha: 86620b738102b1ebc7a8029f647f724d69ba9cb062841298099eaf2fd818d5ed

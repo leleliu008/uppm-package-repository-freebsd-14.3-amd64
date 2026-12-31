@@ -1,5 +1,5 @@
 summary: A free and open source distributed version control system with speed and efficiency
 webpage: https://git-scm.com/
 version: 2.55.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.3-amd64/releases/download/2026.12.07/git-2.55.0-freebsd-14.3-amd64.release.tar.xz
-bin-sha: 915e5484b66f816074971ce53a99177888449e406aae738d6dbc87106cc49932
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.3-amd64/releases/download/2026.12.31/git-2.55.0-freebsd-14.3-amd64.release.tar.xz
+bin-sha: 40d1e60c23abdc4f41689f346ac2d89f50ac11b2344e4f8ad5fe69af8f07ce45
